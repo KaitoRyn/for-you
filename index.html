@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Karisa Amelia Putrii</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(15px);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+      width: 90%;
+      max-width: 500px;
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      color: gold;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+
+    .message {
+      margin: 20px 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #f1f1f1;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      margin-top: 15px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      background: gold;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: white;
+      transform: scale(1.05);
+    }
+
+    .result {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #00ffcc;
+      font-weight: 500;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>✨ Happy 14th Birthday ✨</h1>
+    <h2>Karisa Amelia Putrii 💖</h2>
+
+    <div class="message">
+      semoga bahagia selalu, dan jangan harapkan dia kembali  
+      mending move aja dari pada tersakiti bestt 💅✨
+    </div>
+
+    <p>Apa harapan kamu di umur 14 nanti?</p>
+    <input type="text" id="harapan" placeholder="Tulis harapan kamu di sini...">
+    <button onclick="kasihSemangat()">Kirim 💌</button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script>
+    function kasihSemangat() {
+      const harapan = document.getElementById("harapan").value;
+      const result = document.getElementById("result");
+
+      if(harapan.trim() === "") {
+        result.innerHTML = "Harapan dulu dong besttt 😤✨";
+      } else {
+        result.innerHTML = "Apapun harapan kamu, semoga tercapai yaa 💖✨ SEMANGATTT di umur 14!! Kamu pasti bisaaa 🔥🌟";
+      }
+    }
+  </script>
+
+</body>
+</html>
